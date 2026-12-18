@@ -2,6 +2,12 @@
 
 All notable changes to `laravel-slackcache` will be documented in this file.
 
+## v0.11.1 - 2026-12-18
+
+### Changed
+
+- Dependency updates: `spatie/laravel-health` 1.40.4 to 1.42.0, `laravel/pint` 1.32.1 to 1.32.3, `laravel/pulse` 1.8.1 to 1.10.0, `nunomaduro/collision` 8.9.5 to 8.9.6, `larastan/larastan` 3.14.0 to 3.15.0.
+
 ## v0.11.0 - 2026-11-03
 
 ### Added
